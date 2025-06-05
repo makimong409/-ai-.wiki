@@ -112,6 +112,7 @@ eXternal Interface for Post Human Activation의 약자로, 포스트휴먼(신�
 인게임에서는 뛰어난 기능에 비례하여 쿼츠 시스템의 대격변이 일어났다. 캐릭터에 따른 라인 수와 종류에 따른 개성이 줄고 모두 4개의 라인으로 통일되었으며, 각각의 캐릭터는 라인의 슬롯 수나 전용 속성 슬롯 등의 차이만 보인다. ARCUS 시리즈에서 사라졌던 속성치 시스템은 샤드 스킬 구성에 영향을 주도록 돌아왔으며, 속성이 배정된 슬롯은 속성치를 2배로 적용받거나 특정 라인에만 삽입 가능한 쿼츠가 있는 등 쿼츠 삽입에도 상당히 머리를 굴려야 한다. 마지막으로, 삽입 가능한 쿼츠의 수가 15~16개로 전작들 대비 2배 가까이 증가해버리는 바람에 여의 궤적에서는 슬롯 열 때 사용할 세피스가 전작들 대비 부족한 편이다.
 
 작중에서도 언급되지만 은근히 전세대의 오브먼트를 참고한 모습도 보인다.
+
 Orbal arts (導力魔法オーバルアーツ), commonly referred to as arts (アーツ), are a form of magic that can be activated by using a [tactical orbment]
 Background
 At some point in [the ancient past](https://kiseki.fandom.com/wiki/Ancient_Zemurian_civilisation), people were able to use arts naturally. Since the [Great Collapse](https://kiseki.fandom.com/wiki/Great_Collapse), this talent was progressively lost over the centuries, with only certain groups of people able to use magic. One of these groups is the [Septian Church](https://kiseki.fandom.com/wiki/Septian_Church), which uses a type of magic known as [Thaumaturgy](https://kiseki.fandom.com/wiki/Thaumaturgy), cast through prayer instead of orbments.
